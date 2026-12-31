@@ -1,8 +1,8 @@
 cask "keybindr" do
   arch arm: "aarch64"
 
-  version "0.1.4"
-  sha256 "b6ead5cc1c5ffb49cd23cf66c1eaaad43f5a085c80514aef4c0f0dbbda7cc632"
+  version "0.1.5"
+  sha256 "667729d404043a8fe8b1af5d072042240fbdddd17ccba903f6cbc7b0603a99f9"
 
   url "https://github.com/scx13/homebrew-tap/releases/download/keybindr-v#{version}/Keybindr-v#{version}-macos-#{arch}.zip"
   name "Keybindr"
